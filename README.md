@@ -1,4 +1,6 @@
-# Clinic Flow API
+# Clinic
+
+A Clinic Workflow Project
 
 A local learning project based on the clinic workflow and data model. Use fictional
 patient records only. Login protects the dashboard and API, but role permissions
